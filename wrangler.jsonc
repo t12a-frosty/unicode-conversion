@@ -1,0 +1,17 @@
+{
+  "name": "unicode-conversion",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-27",
+  "assets": {
+    "directory": "./",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "logs",
+      "database_id": "c42f5bf2-e67d-4e3c-8898-509ad13d690b"
+    }
+  ]
+}
